@@ -22,6 +22,16 @@
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/DL.Store.16.0.5.apk"
     },
     {
+  "name": "HTStore",
+  "version": "1.0.0",
+  "category": "Tiện ích",
+  "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ht-store.png",
+  "file": "HTStore.apk",
+  "size": "0 MB",
+  "sha256": "",
+  "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/HTStore.apk"
+   },
+   {
       "name": "DL Tivi",
       "version": "16.0.2",
       "category": "TV",
