@@ -54,7 +54,7 @@
     {
       "name": "Coccoc Browser Lite",
       "version": "1.6",
-      "category": "Tiện ích",
+      "category": "Trình phát video,duyệt web",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/coccoc-browser-lite.png",
       "file": "Coccoc.Browser.Lite.1.6.apk",
       "size": "5.7 MB",
@@ -235,7 +235,7 @@
       "name": "Kiki",
       "version": "24.01.01",
       "category": "Tiện ích",
-      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/kiki.png",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/kiki.jpg",
       "file": "Kiki_24.01.01.apk",
       "size": "14.7 MB",
       "sha256": "36ede6d2e1c737e32024b92567a158b4d63d8bc14f671e42ceec0a3d55d834a0",
@@ -264,8 +264,8 @@
     {
       "name": "MX Player",
       "version": "v3.0.13.Premium",
-      "category": "Giải trí",
-      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/mx-player.png",
+      "category": "Trình phát video,duyệt web",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/mx-player.webp",
       "file": "MX.Player.v3.0.13.Premium.apk",
       "size": "44.9 MB",
       "sha256": "b5e7ec4b8c8712cde0d42c41b713a8aaed082ddc995d7bdf65863f07813d593e",
@@ -275,7 +275,7 @@
       "name": "Nuvio",
       "version": "2.0.3",
       "category": "Phim truyện",
-      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/nuvio.png",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/nuvio.jpg",
       "file": "Nuvio.2.0.3.apk",
       "size": "72.2 MB",
       "sha256": "44b7cbb46f2baf1f9fc5606477ce56594b34881b028cb3fe235e4e2f50a5c140",
@@ -334,7 +334,7 @@
     {
       "name": "Sparkle TV",
       "version": "2.3.1",
-      "category": "TV",
+      "category": "Truyền hình",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/sparkle-tv.jpg",
       "file": "Sparkle.TV.2.3.1.apk",
       "size": "14.5 MB",
@@ -344,7 +344,7 @@
     {
       "name": "SportzX",
       "version": "3.2",
-      "category": "TV",
+      "category": "Thể thao",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/sportzx.jpg",
       "file": "SportzX.3.2.apk",
       "size": "19.9 MB",
@@ -362,7 +362,7 @@
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Super.OK.4.7.apk"
     },
     {
-      "name": "T.t.c APP",
+      "name": "Tất cả APP",
       "version": "1.0",
       "category": "Tiện ích",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ttc-app.png",
@@ -394,7 +394,7 @@
     {
       "name": "TV Bro",
       "version": "1.8.4",
-      "category": "Tiện ích",
+      "category": "Trình phát video,duyệt web",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/tv-bro.png",
       "file": "TV.Bro.1.8.4.apk",
       "size": "6.21 MB",
@@ -424,7 +424,7 @@
     {
       "name": "Vimu Media Player",
       "version": "12.00",
-      "category": "Giải trí",
+      "category": "Trình phát video,duyệt web",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/vimu-media-player.png",
       "file": "Vimu.Media.Player.12.00.apk",
       "size": "59.5 MB",
@@ -434,7 +434,7 @@
     {
       "name": "VLC",
       "version": "3.7.0",
-      "category": "Giải trí",
+      "category": "Trình phát video,duyệt web",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/vlc.png",
       "file": "VLC.3.7.0.apk",
       "size": "45 MB",
