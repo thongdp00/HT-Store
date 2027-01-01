@@ -260,6 +260,16 @@
       "size": "76.6 MB",
       "sha256": "3ac15cf67c0a5f4f9bd82fff7dbf90dcc1ac9d6c2d98a4b33e4c1c2e3a5e3a48",
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/YouTube.2.0.3.apk"
+    },   
+    {
+      "name": "X-plore",
+      "version": "4.46.12",
+      "category": "Tiện ích",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/x-plore.png",
+      "file": "X-plore_4.46.12.apk",
+      "size": "13.2 MB",
+      "sha256": "fe743962d39f40a51b0c1b4df5c8d34b88574380c9a572e86c931dc7250f23e5",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/X-plore_4.46.12.apk"
     },
     {
       "name": "Youtube TV",
