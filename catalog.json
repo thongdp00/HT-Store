@@ -4,7 +4,7 @@
     {
       "name": "CloudStream",
       "version": "4.9.1-PRE",
-      "category": "Giải trí",
+      "category": "Phim truyện",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/cloudstream.png",
       "file": "CloudStream.4.9.1-PRE.apk",
       "size": "76 MB",
@@ -24,7 +24,7 @@
     {
       "name": "DL Tivi",
       "version": "16.0.2",
-      "category": "TV",
+      "category": "Truyền hình",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/dl-tivi.jpg",
       "file": "DL.Tivi.16.0.2.apk",
       "size": "8.92 MB",
@@ -54,7 +54,7 @@
     {
       "name": "File Manager +",
       "version": "3.7.2",
-      "category": "Tiện ích",
+      "category": "Quản lý file,launcher",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/file-manager-plus.jpg",
       "file": "File.Manager.+.3.7.2.apk",
       "size": "29.2 MB",
@@ -64,7 +64,7 @@
     {
       "name": "FPT Play",
       "version": "7.34.13",
-      "category": "TV",
+      "category": "Truyền hình",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/fpt-play.jpg",
       "file": "FPT.Play.7.34.13.apk",
       "size": "63.1 MB",
@@ -74,7 +74,7 @@
     {
       "name": "Get Out VIP+F",
       "version": "1.0",
-      "category": "Giải trí",
+      "category": "Thể thao",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/get-out-vipf.png",
       "file": "Get.Out.VIP+F.apk",
       "size": "15 MB",
@@ -94,7 +94,7 @@
     {
       "name": "HT Launcher",
       "version": "1.4.0",
-      "category": "Launcher",
+      "category": "Quản lý file,launcher",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ht-launcher.png",
       "file": "HT.Launcher.1.4.0.apk",
       "size": "822 KB",
@@ -104,7 +104,7 @@
     {
       "name": "HT Sports",
       "version": "1.0",
-      "category": "TV",
+      "category": "Truyền hình",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ht-sports.png",
       "file": "HT.Sports.1.0.apk",
       "size": "3.06 MB",
@@ -114,7 +114,7 @@
     {
       "name": "HT TV",
       "version": "2.0",
-      "category": "TV",
+      "category": "Truyền hình",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ht-tv.png",
       "file": "HT.TV.2.0.apk",
       "size": "2.21 MB",
@@ -144,7 +144,7 @@
     {
       "name": "Nuvio",
       "version": "2.0.3",
-      "category": "Giải trí",
+      "category": "Phim truyện",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/nuvio.jpg",
       "file": "Nuvio.2.0.3.apk",
       "size": "72.2 MB",
@@ -154,7 +154,7 @@
     {
       "name": "Projectivy Launcher",
       "version": "4.71",
-      "category": "Launcher",
+      "category": "Quản lý file,launcher",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/projectivy-launcher.png",
       "file": "Projectivy.Launcher.4.71.apk",
       "size": "14.8 MB",
@@ -164,7 +164,7 @@
     {
       "name": "R.p.Nha",
       "version": "1.7.4",
-      "category": "Tiện ích",
+      "category": "Phim truyện",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/rapnha.png.png",
       "file": "R.p.Nha.1.7.4.apk",
       "size": "5.96 MB",
@@ -184,7 +184,7 @@
     {
       "name": "Sparkle TV",
       "version": "2.3.1",
-      "category": "TV",
+      "category": "Truyền hình",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/sparkle-tv.jpg",
       "file": "Sparkle.TV.2.3.1.apk",
       "size": "14.5 MB",
@@ -194,7 +194,7 @@
     {
       "name": "SportzX",
       "version": "3.2",
-      "category": "TV",
+      "category": "Thể thao",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/sportzx.jpg",
       "file": "SportzX.3.2.apk",
       "size": "19.9 MB",
@@ -214,7 +214,7 @@
     {
       "name": "T.t.c APP",
       "version": "1.0",
-      "category": "Tiện ích",
+      "category": "Quản lý file,launcher",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ttc-app.png",
       "file": "T.t.c.APP.1.0.apk",
       "size": "517 KB",
@@ -224,7 +224,7 @@
     {
       "name": "TiviMate",
       "version": "2.1.5",
-      "category": "TV",
+      "category": "Truyền hình",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/tivimate.png",
       "file": "TiviMate.2.1.5.apk",
       "size": "8.58 MB",
@@ -244,7 +244,7 @@
     {
       "name": "vAppTV",
       "version": "1.0.2",
-      "category": "TV",
+      "category": "Truyền hình",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/vapptv.jpg",
       "file": "vAppTV.1.0.2.apk",
       "size": "63.8 MB",
@@ -274,7 +274,7 @@
     {
       "name": "X-plore",
       "version": "4.46.12",
-      "category": "Tiện ích",
+      "category": "Quản lý file,launcher",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/x-plore.png",
       "file": "X-plore_4.46.12.apk",
       "size": "13.2 MB",
