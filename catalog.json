@@ -1,7 +1,179 @@
 {
   "notice": "Chào mừng đến với HT Store, kho ứng dụng cho Android TV / Android Box",
   "apps": [
+    {     "name": "Aptoide TV",
+      "version": "5.1.3",
+      "category": "Tiện ích",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/aptoide-tv.png",
+      "file": "Aptoide.TV.5.1.3.apk",
+      "size": "11.5 MB",
+      "sha256": "9118ef8d92dec8629ce8e3440b536c2975dcfdc068ae220b504304ad9da2c74d",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Aptoide.TV.5.1.3.apk"
+    },
     {
+      "name": "atvTools",
+      "version": "1.3.0",
+      "category": "Tiện ích",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/atvtools.png",
+      "file": "atvTools.1.3.0.apk",
+      "size": "44.7 MB",
+      "sha256": "1ea4f6fa446c2e0817e9c6ff6d144a2c47ab8e71887cf57aeeeb7fd4bf8fb922",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/atvTools.1.3.0.apk"
+    },
+    {
+      "name": "Ban phim Android TV",
+      "version": "1.4.3.190711",
+      "category": "Tiện ích",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ban-phim-android-tv.png",
+      "file": "Ban.phim.Android.TV.1.4.3.190711.apk",
+      "size": "2.53 MB",
+      "sha256": "f4372c84a8d9ef5f3757ed692251c0828c408271b80892637a8ceeb8a8b08b8b",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Ban.phim.Android.TV.1.4.3.190711.apk"
+    },
+    {
+      "name": "Beecube Store",
+      "version": "3.5",
+      "category": "Tiện ích",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/beecube-store.png",
+      "file": "Beecube.Store.3.5.apk",
+      "size": "7.13 MB",
+      "sha256": "a4248fc3c854a32efcd1e6c806274f3f2bcc7f5adce17e24fb5f4263dc5b4bd6",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Beecube.Store.3.5.apk"
+    },
+    {
+      "name": "CloudStream",
+      "version": "4.9.1-PRE",
+      "category": "Giải trí",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/cloudstream.png",
+      "file": "CloudStream.4.9.1-PRE.apk",
+      "size": "76 MB",
+      "sha256": "2f0eae8da4b4b46044949f7b9f450a13e27c584a229249b81ce86a758c6b98fa",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/CloudStream.4.9.1-PRE.apk"
+    },
+    {
+      "name": "Coccoc Browser Lite",
+      "version": "1.6",
+      "category": "Tiện ích",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/coccoc-browser-lite.png",
+      "file": "Coccoc.Browser.Lite.1.6.apk",
+      "size": "5.7 MB",
+      "sha256": "76303f53ae27ba70fd61ae7fda3ab15bbeca685673245d7b18f9660f6f933c58",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Coccoc.Browser.Lite.1.6.apk"
+    },
+    {
+      
+      "name": "DVT Smart Karaoke 4K",
+      "version": "1.0.1",
+      "category": "Giải trí",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/dvt-smart-karaoke-4k.png",
+      "file": "DVT.Smart.Karaoke.4K.1.0.1.apk",
+      "size": "28.9 MB",
+      "sha256": "dc4ef02fc79907bb650da6ea2ac0ee549cdd85d369bbae321d139f7eb406282b",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/DVT.Smart.Karaoke.4K.1.0.1.apk"
+    },
+    {
+      "name": "DVTStore",
+      "version": "3.4",
+      "category": "Tiện ích",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/dvtstore.png",
+      "file": "DVTStore.3.4.apk",
+      "size": "530 KB",
+      "sha256": "5e4b56639d0bb0dc431754549e1558e540bf04b54f485495677b185461fa8752",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/DVTStore.3.4.apk"
+    },
+    {
+      "name": "HiPhim",
+      "version": "1.24.0",
+      "category": "Giải trí",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/hiphim.png",
+      "file": "HiPhim.1.24.0.apk",
+      "size": "5.31 MB",
+      "sha256": "7392ef1da967eedde5f23fd4bce23bdb523d25604c0a974d14759fd32d5f560f",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/HiPhim.1.24.0.apk"
+    },
+    {
+      
+      "name": "iMedia TV",
+      "version": "25.08.06.B",
+      "category": "TV",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/imedia-tv.png",
+      "file": "iMedia.TV.25.08.06.B.apk",
+      "size": "20.3 MB",
+      "sha256": "c30d62017e42e60388b2923ba91008ef0b8d6d9fdf57e44f406ad39c250c08fe",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/iMedia.TV.25.08.06.B.apk"
+    },
+    {
+      "name": "K-TV",
+      "version": "2.5",
+      "category": "TV",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/k-tv.png",
+      "file": "K-TV.2.5.apk",
+      "size": "14.8 MB",
+      "sha256": "f5d4f40226be9ace9e06189304d7c8b10e509e799afa1d993875916e2fc18ddd",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/K-TV.2.5.apk"
+    },
+    {
+     
+      "name": "LeanKey Keyboard Pro",
+      "version": "6.1.20",
+      "category": "Tiện ích",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/leankey-keyboard-pro.png",
+      "file": "LeanKey.Keyboard.Pro.6.1.20.apk",
+      "size": "4.03 MB",
+      "sha256": "a2be6ddcf917313263869d0ab044feb8710c0dd970200316ced17b6758d08351",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/LeanKey.Keyboard.Pro.6.1.20.apk"
+    },
+    {
+      "name": "MStore",
+      "version": "3.9.1",
+      "category": "Tiện ích",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/mstore.png",
+      "file": "MStore.3.9.1.apk",
+      "size": "29.6 MB",
+      "sha256": "b4bbaa7c15c607ce7433c6ef3abf56ad3a95825906c8d74aba2a2818e4e9e5fc",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/MStore.3.9.1.apk"
+    },
+    {
+      "name": "MX Player",
+      "version": "v3.0.13.Premium",
+      "category": "Giải trí",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/mx-player.webp",
+      "file": "MX.Player.v3.0.13.Premium.apk",
+      "size": "44.9 MB",
+      "sha256": "b5e7ec4b8c8712cde0d42c41b713a8aaed082ddc995d7bdf65863f07813d593e",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/MX.Player.v3.0.13.Premium.apk"      
+    },
+    {
+      "name": "TV Store",
+      "version": "2.0.3",
+      "category": "Tiện ích",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/tv-store.png",
+      "file": "TV.Store.2.0.3.apk",
+      "size": "7.17 MB",
+      "sha256": "c3f33e3dfc9c794f2107524fbb599565301bdd6540d911b441464ce5408e864d",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/TV.Store.2.0.3.apk"
+    },
+    {
+      "name": "Vimu Media Player",
+      "version": "12.00",
+      "category": "Giải trí",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/vimu-media-player.png",
+      "file": "Vimu.Media.Player.12.00.apk",
+      "size": "59.5 MB",
+      "sha256": "a0d137a1c4a7fa718e486273e618d4a2bcbce918597a3dcaec1c1f3b928b60dc",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Vimu.Media.Player.12.00.apk"
+    },
+    {
+      "name": "VLC",
+      "version": "3.7.0",
+      "category": "Giải trí",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/vlc.png",
+      "file": "VLC.3.7.0.apk",
+      "size": "45 MB",
+      "sha256": "68c4af175db2895b6045209ae01853c28b0fbb230c363bafc358c18de0cc88be",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/VLC.3.7.0.apk"
+    },
+    { 
       "name": "CloudStream",
       "version": "4.9.1-PRE",
       "category": "Phim truyện",
