@@ -3,7 +3,7 @@
   "apps": [
     {     "name": "Aptoide TV",
       "version": "5.1.3",
-      "category": "Tiện ích",
+      "category": "Kho ứng dụng",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/aptoide-tv.png",
       "file": "Aptoide.TV.5.1.3.apk",
       "size": "11.5 MB",
@@ -33,7 +33,7 @@
     {
       "name": "Beecube Store",
       "version": "3.5",
-      "category": "Tiện ích",
+      "category": "Kho ứng dụng",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/beecube-store.png",
       "file": "Beecube.Store.3.5.apk",
       "size": "7.13 MB",
@@ -74,7 +74,7 @@
     {
       "name": "DVTStore",
       "version": "3.4",
-      "category": "Tiện ích",
+      "category": "Kho ứng dụng",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/dvtstore.png",
       "file": "DVTStore.3.4.apk",
       "size": "530 KB",
@@ -84,7 +84,7 @@
     {
       "name": "HiPhim",
       "version": "1.24.0",
-      "category": "Giải trí",
+      "category": "Phim truyện",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/hiphim.png",
       "file": "HiPhim.1.24.0.apk",
       "size": "5.31 MB",
@@ -95,7 +95,7 @@
       
       "name": "iMedia TV",
       "version": "25.08.06.B",
-      "category": "TV",
+      "category": "Truyền hình",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/imedia-tv.png",
       "file": "iMedia.TV.25.08.06.B.apk",
       "size": "20.3 MB",
@@ -105,7 +105,7 @@
     {
       "name": "K-TV",
       "version": "2.5",
-      "category": "TV",
+      "category": "Truyền hình",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/k-tv.png",
       "file": "K-TV.2.5.apk",
       "size": "14.8 MB",
@@ -126,7 +126,7 @@
     {
       "name": "MStore",
       "version": "3.9.1",
-      "category": "Tiện ích",
+      "category": "Kho ứng dụng",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/mstore.png",
       "file": "MStore.3.9.1.apk",
       "size": "29.6 MB",
@@ -146,7 +146,7 @@
     {
       "name": "TV Store",
       "version": "2.0.3",
-      "category": "Tiện ích",
+      "category": "Kho ứng dụng",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/tv-store.png",
       "file": "TV.Store.2.0.3.apk",
       "size": "7.17 MB",
@@ -186,7 +186,7 @@
     {
       "name": "DL Store",
       "version": "16.0.5",
-      "category": "Tiện ích",
+      "category": "Kho ứng dụng",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/dlstore.jpg",
       "file": "DL.Store.16.0.5.apk",
       "size": "4.43 MB",
@@ -204,14 +204,14 @@
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/DL.Tivi.16.0.2.apk"
     },
     {
-      "name": "HTStore",
-      "version": "1.0.0",
-      "category": "Tiện ích",
+    "name": "HT Store",
+      "version": "1.0.26",
+      "category": "Kho ứng dụng",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ht-store.png",
-      "file": "HTStore.apk",
-      "size": "0 MB",
-      "sha256": "",
-      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/HTStore.apk"
+      "file": "HT.Store.1.0.26.apk",
+      "size": "545 KB",
+      "sha256": "3eb4e349f52e25da524c6ae24c59253efac2f639dd9d55ba71aca4d7101da6b1",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/HT.Store.1.0.26.apk"
     },
     {
       "name": "Ferrari Downloader",
@@ -406,7 +406,7 @@
     {
       "name": "TV Store",
       "version": "2.0.3",
-      "category": "Tiện ích",
+      "category": "Kho ứng dụng",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/tv-store.png",
       "file": "TV.Store.2.0.3.apk",
       "size": "7.17 MB",
@@ -462,6 +462,46 @@
       "size": "29.8 MB",
       "sha256": "a0817dd0c164740ce9ae32b42cc84cf6c17cf6b026598d0596ea668938936bd2",
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Youtube.TV.1.0.3.apk"
+      {
+      "name": "RC2415Y",
+      "version": "2.1",
+      "category": "Tiện ích",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/rc2415y.png",
+      "file": "RC2415Y.2.1.apk",
+      "size": "5.83 MB",
+      "sha256": "60c6f26932a156bffdf220dbffc486c6e96ba2807d612dba421ed99d7722ebb3",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/RC2415Y.2.1.apk"
+    },
+    {
+      "name": "Remote ATV",
+      "version": "5.0.6",
+      "category": "Tiện ích",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/remote-atv.png",
+      "file": "Remote.ATV.5.0.6.apk",
+      "size": "19.6 MB",
+      "sha256": "470c215567adc8159451bda9993c3b01460079251b06f21d415b7c6fa979f463",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Remote.ATV.5.0.6.apk"
+    },
+    {
+      "name": "Trình quản lý hỗ trợ tiếp cận",
+      "version": "1.8",
+      "category": "Tiện ích",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/trinh-quan-ly-ho-tro-tiep-can.png",
+      "file": "Trinh.quan.ly.ho.tro.tiep.can.1.8.apk",
+      "size": "989 KB",
+      "sha256": "a479718f84020cb999070b376e0e1e81ae5b029e2edecb69eb5bd8cd968413b1",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Trinh.quan.ly.ho.tro.tiep.can.1.8.apk"
+    },
+    {
+      "name": "TV Bro",
+      "version": "1.8.4",
+      "category": "Tiện ích",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/tv-bro.png",
+      "file": "TV.Bro.1.8.4.apk",
+      "size": "6.21 MB",
+      "sha256": "ff4ca5d81880138e0876e1425220ee32698888f6263329605f073500cae6128d",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/TV.Bro.1.8.4.apk"
+    }
     }
   ]
 }
