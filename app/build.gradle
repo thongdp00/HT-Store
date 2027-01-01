@@ -1,0 +1,52 @@
+plugins {
+    id 'com.android.application'
+}
+
+def ksFile = System.getenv('KEYSTORE_FILE')
+
+android {
+    namespace 'com.ht.store'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.ht.store'
+        minSdk 21
+        targetSdk 34
+        versionCode((System.getenv('GITHUB_RUN_NUMBER') ?: '1') as int)
+        versionName "1.0.${System.getenv('GITHUB_RUN_NUMBER') ?: '0'}"
+        buildConfigField 'String', 'STORE_REPO',
+                "\"${System.getenv('GITHUB_REPOSITORY') ?: 'thongdp00/HT-Store'}\""
+    }
+
+    buildFeatures { buildConfig true }
+
+    signingConfigs {
+        if (ksFile) {
+            release {
+                storeFile file(ksFile)
+                storePassword System.getenv('KEYSTORE_PASSWORD')
+                keyAlias System.getenv('KEY_ALIAS')
+                keyPassword System.getenv('KEYSTORE_PASSWORD')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig ksFile ? signingConfigs.release : signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint { abortOnError false }
+}
+
+dependencies {
+    implementation 'com.google.zxing:core:3.3.3'
+    testImplementation 'junit:junit:4.13.2'
+}

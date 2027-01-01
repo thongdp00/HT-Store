@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HT Store - Gửi APK</title>
+<style>
+body{margin:0;background:#0f1d35;color:#fff;font:16px system-ui,sans-serif}
+main{max-width:520px;margin:auto;padding:24px}
+input,button{font:inherit;box-sizing:border-box;width:100%;padding:12px;border-radius:10px;border:0;margin:6px 0}
+#drop{border:2px dashed #4fe3c1;border-radius:14px;padding:36px 12px;text-align:center;cursor:pointer;margin:12px 0}
+#drop.over{background:#1b2e50}
+.item{background:#1b2e50;border-radius:10px;padding:10px 12px;margin:8px 0;word-break:break-all}
+progress{width:100%}
+</style>
+<main>
+<h2>HT Store · Gửi APK lên TV</h2>
+<label>Mã PIN trên TV<input id="pin" inputmode="numeric" maxlength="6" autocomplete="off"></label>
+<div id="drop">Kéo thả file vào đây, hoặc bấm để chọn<br><small>APK · APKS · XAPK · APKM · APK+</small></div>
+<input id="file" type="file" multiple accept=".apk,.apks,.xapk,.apkm,.apk+,.zip" hidden>
+<div id="list"></div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+$('pin').value = location.hash.slice(1);
+let queue = Promise.resolve();
+function send(file) {
+  const box = document.createElement('div'); box.className = 'item';
+  const label = document.createElement('div'); label.textContent = file.name;
+  const bar = document.createElement('progress'); bar.max = 1; bar.value = 0;
+  const state = document.createElement('small'); state.textContent = 'Đang chờ';
+  box.append(label, bar, state); $('list').append(box);
+  queue = queue.then(() => new Promise(done => {
+    const x = new XMLHttpRequest();
+    x.open('PUT', '/upload?pin=' + encodeURIComponent($('pin').value.trim()) + '&name=' + encodeURIComponent(file.name));
+    x.upload.onprogress = e => { bar.value = e.loaded / e.total; state.textContent = Math.round(100 * bar.value) + '%'; };
+    x.onload = () => { state.textContent = x.status === 200 ? 'Đã gửi. Xem trên TV.' : x.responseText; done(); };
+    x.onerror = () => { state.textContent = 'Mất kết nối. Giữ HT Store đang mở rồi thử lại.'; done(); };
+    x.send(file);
+  }));
+}
+const drop = $('drop');
+drop.onclick = () => $('file').click();
+$('file').onchange = e => { [...e.target.files].forEach(send); e.target.value = ''; };
+drop.ondragover = e => { e.preventDefault(); drop.className = 'over'; };
+drop.ondragleave = () => drop.className = '';
+drop.ondrop = e => { e.preventDefault(); drop.className = ''; [...e.dataTransfer.files].forEach(send); };
+</script>
+</html>
