@@ -401,6 +401,26 @@
       "sha256": "ff4ca5d81880138e0876e1425220ee32698888f6263329605f073500cae6128d",
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/TV.Bro.1.8.4.apk"
     },
+    { 
+      "name": "Stremio",
+      "version": "apk+",
+      "category": "Phim truyện",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/stremio.png",
+      "file": "Stremio.apk+",
+      "size": "77.9 MB",
+      "sha256": "214d3fc8f08465a9da7beb73f6b44b5c7ae9474bb1156909afa8d8e1e3419107",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Stremio.apk+"
+    },
+    {
+      "name": "TV360",
+      "version": "6.3.1",
+      "category": "Truyền hình",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/tv360.png",
+      "file": "TV360.6.3.1.apk",
+      "size": "57.5 MB",
+      "sha256": "1e8b7e30f5ab25faf12107b050b0911c11f3e5fc308bc7fcc69c180819501260",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/TV360.6.3.1.apk"
+    },
     {
       "name": "TV Store",
       "version": "2.0.3",
