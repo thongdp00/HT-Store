@@ -254,22 +254,3 @@
     {
       "name": "YouTube",
       "version": "2.0.3",
-      "category": "Giải trí",
-      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/youtube.png",
-      "file": "YouTube.2.0.3.apk",
-      "size": "76.6 MB",
-      "sha256": "3ac15cf67c0a5f4f9bd82fff7dbf90dcc1ac9d6c2d98a4b33e4c1c2e3a48",
-      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/YouTube.2.0.3.apk"
-    },
-    {
-      "name": "Youtube TV",
-      "version": "1.0.3",
-      "category": "TV",
-      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/youtube-tv.png",
-      "file": "Youtube.TV.1.0.3.apk",
-      "size": "29.8 MB",
-      "sha256": "a0817dd0c164740ce9ae32b42cc84cf6c17cf6b026598d0596ea668938936bd2",
-      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Youtube.TV.1.0.3.apk"
-    }
-  ]
-}
