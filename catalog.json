@@ -6,6 +6,8 @@
   {
     [
   {
+    [
+  {
     "name": "CloudStream",
     "version": "4.9.1-PRE",
     "category": "Giải trí",
@@ -62,4 +64,217 @@
     "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/fpt-play.png",
     "file": "FPT.Play.7.34.13.apk",
     "size": "63.1 MB",
-    "sha256": "8f6dafbbd7506491654d981305a4cb8a2171
+    "sha256": "8f6dafbbd7506491654d981305a4cb8a2171859d4dd33e836576c885baeb546d",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/FPT.Play.7.34.13.apk"
+  },
+  {
+    "name": "Get Out VIP+F",
+    "version": "1.0",
+    "category": "Giải trí",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/get-out-vipf.png",
+    "file": "Get.Out.VIP+F.apk",
+    "size": "15 MB",
+    "sha256": "dac01fe384de3c0a37c33750261f6be16981f98d59bb582cf2e17cdde0398d5d",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Get.Out.VIP+F.apk"
+  },
+  {
+    "name": "HT Karaoke",
+    "version": "2.0.0",
+    "category": "Giải trí",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ht-karaoke.png",
+    "file": "HT.Karaoke.2.0.0.apk",
+    "size": "10.8 MB",
+    "sha256": "ab75d992bfe683489fae9ccd49125290c79ac4a27544728e6fa17dad4c3a846c",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/HT.Karaoke.2.0.0.apk"
+  },
+  {
+    "name": "HT Launcher",
+    "version": "1.4.0",
+    "category": "Launcher",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ht-launcher.png",
+    "file": "HT.Launcher.1.4.0.apk",
+    "size": "822 KB",
+    "sha256": "4dd0e38efd9635e2581fb17ebc3df662ec76e05635d9590a5c22b697dc081bd0",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/HT.Launcher.1.4.0.apk"
+  },
+  {
+    "name": "HT Sports",
+    "version": "1.0",
+    "category": "TV",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ht-sports.png",
+    "file": "HT.Sports.1.0.apk",
+    "size": "3.06 MB",
+    "sha256": "f74af93cb26fdf2680d1cb41128d47161561aed26970b3a3a85601be985a1c76",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/HT.Sports.1.0.apk"
+  },
+  {
+    "name": "HT TV",
+    "version": "2.0",
+    "category": "TV",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ht-tv.png",
+    "file": "HT.TV.2.0.apk",
+    "size": "2.21 MB",
+    "sha256": "e84a7171f3df316d3d5c6d8ff7ee56ec0ffcafc874d9fa893e1e547dde8afb8c",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/HT.TV.2.0.apk"
+  },
+  {
+    "name": "HT Voice",
+    "version": "1.0.0",
+    "category": "Tiện ích",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ht-voice.png",
+    "file": "HT.Voice.1.0.0.apk",
+    "size": "14 MB",
+    "sha256": "d754d241c01fb1ec9ff0e9ef5a5e70e14d5252d4154260427a1457fb5a43f9c2",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/HT.Voice.1.0.0.apk"
+  },
+  {
+    "name": "Kiki",
+    "version": "24.01.01",
+    "category": "Tiện ích",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/kiki.png",
+    "file": "Kiki_24.01.01.apk",
+    "size": "14.7 MB",
+    "sha256": "36ede6d2e1c737e32024b92567a158b4d63d8bc14f671e42ceec0a3d55d834a0",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Kiki_24.01.01.apk"
+  },
+  {
+    "name": "Nuvio",
+    "version": "2.0.3",
+    "category": "Giải trí",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/nuvio.png",
+    "file": "Nuvio.2.0.3.apk",
+    "size": "72.2 MB",
+    "sha256": "44b7cbb46f2baf1f9fc5606477ce56594b34881b028cb3fe235e4e2f50a5c140",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Nuvio.2.0.3.apk"
+  },
+  {
+    "name": "Projectivy Launcher",
+    "version": "4.71",
+    "category": "Launcher",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/projectivy-launcher.png",
+    "file": "Projectivy.Launcher.4.71.apk",
+    "size": "14.8 MB",
+    "sha256": "262f4f6aad0c6241a3d744b745e294907f2189aaf73b65e2b8eb70cef9ddf318",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Projectivy.Launcher.4.71.apk"
+  },
+  {
+    "name": "R.p.Nha",
+    "version": "1.7.4",
+    "category": "Tiện ích",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/rpnha.png",
+    "file": "R.p.Nha.1.7.4.apk",
+    "size": "5.96 MB",
+    "sha256": "33a9ea617456bf65bb212a382cfc5a57dd81392e8ac4b273157a82b6da787d69",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/R.p.Nha.1.7.4.apk"
+  },
+  {
+    "name": "SmartTube",
+    "version": "32.97",
+    "category": "Giải trí",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/smarttube.png",
+    "file": "SmartTube.32.97.apk",
+    "size": "24.5 MB",
+    "sha256": "fd5da3b3c83818431bcd994a44ecc3f5a4a8d8605d16ba40ab8fabf5f83d1f9f",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/SmartTube.32.97.apk"
+  },
+  {
+    "name": "Sparkle TV",
+    "version": "2.3.1",
+    "category": "TV",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/sparkle-tv.png",
+    "file": "Sparkle.TV.2.3.1.apk",
+    "size": "14.5 MB",
+    "sha256": "59d7bb5310b808dd930b302f31a837d54551f96ee7b71d2089d8273748d53737",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Sparkle.TV.2.3.1.apk"
+  },
+  {
+    "name": "SportzX",
+    "version": "3.2",
+    "category": "TV",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/sportzx.png",
+    "file": "SportzX.3.2.apk",
+    "size": "19.9 MB",
+    "sha256": "95222ab63c05846d41dcfb2b0fe799131d233360e4d122d3a07919206931a78b",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/SportzX.3.2.apk"
+  },
+  {
+    "name": "Super OK",
+    "version": "4.7",
+    "category": "Giải trí",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/super-ok.png",
+    "file": "Super.OK.4.7.apk",
+    "size": "59.9 MB",
+    "sha256": "831af4434759797adfcb24f4ea7eb4d81ae0a521114db2149a4a1e19b2356823",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Super.OK.4.7.apk"
+  },
+  {
+    "name": "T.t.c APP",
+    "version": "1.0",
+    "category": "Tiện ích",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ttc-app.png",
+    "file": "T.t.c.APP.1.0.apk",
+    "size": "517 KB",
+    "sha256": "d31f5c17574e45e9c3c73fb90aae4823992d4b2e1a53819127d219a6ca4271cb",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/T.t.c.APP.1.0.apk"
+  },
+  {
+    "name": "TiviMate",
+    "version": "2.1.5",
+    "category": "TV",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/tivimate.png",
+    "file": "TiviMate.2.1.5.apk",
+    "size": "8.58 MB",
+    "sha256": "5dcf0510deb59ec4f613730e56670c941c590e481a44cd3720f59acc62f12c87",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/TiviMate.2.1.5.apk"
+  },
+  {
+    "name": "TV Store",
+    "version": "2.0.3",
+    "category": "Tiện ích",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/tv-store.png",
+    "file": "TV.Store.2.0.3.apk",
+    "size": "7.17 MB",
+    "sha256": "c3f33e3dfc9c794f2107524fbb599565301bdd6540d911b441464ce5408e864d",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/TV.Store.2.0.3.apk"
+  },
+  {
+    "name": "vAppTV",
+    "version": "1.0.2",
+    "category": "TV",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/vapptv.png",
+    "file": "vAppTV.1.0.2.apk",
+    "size": "63.8 MB",
+    "sha256": "d92d667768ca5a7cffaed0a450734f7ee0fd12457ba628a6b6c64aff32c83faa",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/vAppTV.1.0.2.apk"
+  },
+  {
+    "name": "YouTube",
+    "version": "1.10.1",
+    "category": "Giải trí",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/youtube.png",
+    "file": "YouTube.1.10.1.apk",
+    "size": "37.4 MB",
+    "sha256": "0a55e97db97eec8e6f860b072c26e1c9f0d0dc628ba0aa7146e7f6cba85ba0e7",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/YouTube.1.10.1.apk"
+  },
+  {
+    "name": "YouTube",
+    "version": "2.0.3",
+    "category": "Giải trí",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/youtube.png",
+    "file": "YouTube.2.0.3.apk",
+    "size": "76.6 MB",
+    "sha256": "3ac15cf67c0a5f4f9bd82fff7dbf90dcc1ac9d6c2d98a4b33e4c1c2e3a48",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/YouTube.2.0.3.apk"
+  },
+  {
+    "name": "Youtube TV",
+    "version": "1.0.3",
+    "category": "TV",
+    "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/youtube-tv.png",
+    "file": "Youtube.TV.1.0.3.apk",
+    "size": "29.8 MB",
+    "sha256": "a0817dd0c164740ce9ae32b42cc84cf6c17cf6b026598d0596ea668938936bd2",
+    "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Youtube.TV.1.0.3.apk"
+  }
+]
