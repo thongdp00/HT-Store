@@ -35,6 +35,14 @@ Không có khóa cố định thì mỗi lần build ký bằng một khóa khá
 Repo phải để **Public**. Ai cũng tải được các file trong kho.
 Cập nhật HT Store qua mạng cần có khóa ký cố định (mục trên).
 
+## Sắp xếp giao diện bằng catalog.json
+Thêm mỗi ứng dụng vào `apps` (ảnh phải là link https, định dạng PNG/JPG/WebP):
+```json
+{"name": "Tên ứng dụng", "category": "Xem Phim", "version": "1.0",
+ "file": "ten-file-trong-kho.apk", "icon": "https://...", "banner": "https://..."}
+```
+File chưa khai báo sẽ nằm ở mục "Ứng dụng khác". Nút ⚙ mở các chức năng còn lại.
+
 ## Sử dụng
 - Lần cài đầu: cho phép HT Store "cài ứng dụng không rõ nguồn gốc" khi được hỏi.
 - **Gửi từ máy tính:** mở mục này trên TV, nhập địa chỉ vào trình duyệt máy tính, nhập mã PIN, kéo thả file.

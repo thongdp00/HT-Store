@@ -53,13 +53,20 @@ public class MainActivity extends Activity {
     private static final int TAB_APPS = 2;
     private static final int TAB_STORE = 3;
 
-    private final Button[] tabs = new Button[4];
+    private GitHubStore.Catalog catalog;
+    private boolean loading;
+    private String query = "";
+    private View settings;
+    private TextView notice;
+    private final Map<String, Bitmap> images = new java.util.HashMap<>();
+    private final java.util.concurrent.ExecutorService loader =
+            java.util.concurrent.Executors.newFixedThreadPool(3);
     private LinearLayout content;
     private ScrollView scroll;
     private File inbox;
     private UploadServer server;
     private int port;
-    private int tab = TAB_FILES;
+    private int tab = TAB_STORE;
     private boolean scanStorage;
     private boolean installing;
     private boolean downloading;
@@ -87,8 +94,8 @@ public class MainActivity extends Activity {
         filter.addDataScheme("package");
         registerReceiver(packageChanges, filter); // System broadcasts need no export flag.
 
-        show(TAB_FILES);
-        tabs[TAB_FILES].requestFocus();
+        show(TAB_STORE);
+        settings.requestFocus();
     }
 
     @Override
@@ -119,39 +126,70 @@ public class MainActivity extends Activity {
 
     private void buildLayout() {
         LinearLayout root = new LinearLayout(this);
-        root.setOrientation(LinearLayout.HORIZONTAL);
-        root.setPadding(dp(32), dp(24), dp(32), dp(24));
+        root.setOrientation(LinearLayout.VERTICAL);
+        root.setPadding(dp(20), dp(16), dp(20), 0);
+        root.setBackground(new android.graphics.drawable.GradientDrawable(
+                android.graphics.drawable.GradientDrawable.Orientation.TL_BR,
+                new int[]{0xFF07052B, 0xFF3A0CA3, 0xFF0B0840}));
 
-        LinearLayout menu = new LinearLayout(this);
-        menu.setOrientation(LinearLayout.VERTICAL);
+        LinearLayout bar = new LinearLayout(this);
+        bar.setGravity(Gravity.CENTER_VERTICAL);
         ImageView logo = new ImageView(this);
         logo.setImageResource(R.drawable.logo);
-        logo.setAdjustViewBounds(true);
-        menu.addView(logo, new LinearLayout.LayoutParams(dp(200), dp(150)));
-        String[] names = {"Cài đặt APK", "Gửi từ máy tính", "Ứng dụng đã cài", "Kho trên GitHub"};
-        for (int i = 0; i < names.length; i++) {
-            final int index = i;
-            tabs[i] = button(names[i], v -> show(index));
-            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(dp(200), dp(52));
-            lp.topMargin = dp(12);
-            menu.addView(tabs[i], lp);
-        }
-        root.addView(menu);
+        bar.addView(logo, new LinearLayout.LayoutParams(dp(56), dp(56)));
+
+        notice = new TextView(this);
+        notice.setTextColor(0xFF9FD0FF);
+        notice.setSingleLine(true);
+        notice.setEllipsize(android.text.TextUtils.TruncateAt.MARQUEE);
+        notice.setMarqueeRepeatLimit(-1);
+        notice.setSelected(true);
+        notice.setBackgroundColor(0x22FFFFFF);
+        notice.setPadding(dp(16), dp(10), dp(16), dp(10));
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, -2, 1);
+        lp.leftMargin = lp.rightMargin = dp(12);
+        bar.addView(notice, lp);
+
+        android.widget.EditText search = new android.widget.EditText(this);
+        search.setHint("Tìm...");
+        search.setSingleLine(true);
+        search.setTextColor(Color.WHITE);
+        search.setHintTextColor(0xAAFFFFFF);
+        search.addTextChangedListener(new android.text.TextWatcher() {
+            public void beforeTextChanged(CharSequence c, int a, int b, int d) {}
+            public void onTextChanged(CharSequence c, int a, int b, int d) {}
+            public void afterTextChanged(android.text.Editable e) {
+                query = e.toString().trim().toLowerCase(java.util.Locale.ROOT);
+                show(TAB_STORE);
+            }
+        });
+        bar.addView(search, new LinearLayout.LayoutParams(dp(140), dp(48)));
+        settings = button("⚙", v -> menu());
+        bar.addView(settings, new LinearLayout.LayoutParams(dp(56), dp(48)));
+        root.addView(bar);
 
         scroll = new ScrollView(this);
         content = new LinearLayout(this);
         content.setOrientation(LinearLayout.VERTICAL);
-        content.setPadding(dp(24), 0, dp(8), dp(8));
+        content.setPadding(0, 0, 0, dp(16));
         scroll.addView(content);
-        root.addView(scroll, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1));
+        root.addView(scroll, new LinearLayout.LayoutParams(-1, 0, 1));
         setContentView(root);
+    }
+
+    private void menu() {
+        String[] items = {"Trang chủ", "Cài file APK", "Gửi từ máy tính", "Ứng dụng đã cài", "Tải lại kho"};
+        int[] pages = {TAB_STORE, TAB_FILES, TAB_UPLOAD, TAB_APPS, TAB_STORE};
+        new AlertDialog.Builder(this).setItems(items, (d, i) -> {
+            if (i == 4) catalog = null;
+            show(pages[i]);
+        }).show();
     }
 
     private void show(int which) {
         boolean focusInContent = content.hasFocus();
         tab = which;
         generation++;
-        for (int i = 0; i < tabs.length; i++) tabs[i].setSelected(i == which);
         content.removeAllViews();
         scroll.scrollTo(0, 0);
         if (which == TAB_FILES) showFiles();
@@ -159,13 +197,15 @@ public class MainActivity extends Activity {
         else if (which == TAB_APPS) showApps();
         else showStore();
         // Rebuilding removes the focused view, so put the focus somewhere sensible.
-        if (focusInContent && !content.requestFocus()) tabs[which].requestFocus();
+        if (focusInContent && !content.requestFocus()) settings.requestFocus();
     }
 
     @Override
     public void onBackPressed() {
-        if (content.hasFocus()) tabs[tab].requestFocus();
-        else super.onBackPressed();
+        if (tab != TAB_STORE) {
+            show(TAB_STORE);
+            settings.requestFocus();
+        } else super.onBackPressed();
     }
 
     // ---------- Files ----------
@@ -302,48 +342,132 @@ public class MainActivity extends Activity {
     // ---------- GitHub store ----------
 
     private void showStore() {
-        title("Kho ứng dụng trên GitHub");
-        content.addView(button("Tải lại danh sách", v -> show(TAB_STORE)), rowParams());
-        final int mine = generation;
-        note("Đang tải danh sách...");
+        if (catalog == null) {
+            note("Đang tải kho ứng dụng...");
+            loadCatalog();
+            return;
+        }
+        notice.setText(catalog.notice);
+        if (catalog.update != null) {
+            content.addView(button("Cập nhật HT Store 1.0." + catalog.update.selfBuild,
+                    v -> download(catalog.update)), rowParams());
+        }
+        Map<String, LinearLayout> rows = new LinkedHashMap<>();
+        for (GitHubStore.Item item : catalog.apps) {
+            if (!item.title.toLowerCase(java.util.Locale.ROOT).contains(query)) continue;
+            LinearLayout row = rows.get(item.category);
+            if (row == null) {
+                text(item.category, 18, Color.WHITE);
+                android.widget.HorizontalScrollView h = new android.widget.HorizontalScrollView(this);
+                row = new LinearLayout(this);
+                row.setPadding(dp(4), dp(6), dp(4), dp(6));
+                h.addView(row);
+                content.addView(h);
+                rows.put(item.category, row);
+            }
+            card(row, item);
+        }
+        if (rows.isEmpty()) note(query.isEmpty() ? "Kho chưa có ứng dụng nào." : "Không tìm thấy.");
+    }
+
+    private void loadCatalog() {
+        if (loading) return;
+        loading = true;
         new Thread(() -> {
-            List<GitHubStore.Item> items = null;
+            GitHubStore.Catalog found = null;
             String error = null;
             try {
-                items = GitHubStore.list();
+                found = GitHubStore.catalog();
             } catch (IOException | RuntimeException e) {
                 error = e.getMessage();
             }
-            final List<GitHubStore.Item> found = items;
+            final GitHubStore.Catalog result = found;
             final String problem = error;
             runOnUiThread(() -> {
-                if (mine != generation || isDestroyed()) return;
-                content.removeViewAt(content.getChildCount() - 1);
-                if (found == null) {
+                loading = false;
+                if (isDestroyed()) return;
+                catalog = result;
+                if (tab != TAB_STORE) return;
+                if (result != null) {
+                    show(TAB_STORE);
+                } else {
+                    content.removeAllViews();
                     note("Không tải được: " + problem);
-                    return;
+                    content.addView(button("Thử lại", v -> show(TAB_STORE)), rowParams());
                 }
-                GitHubStore.Item update = null;
-                int shown = 0;
-                for (GitHubStore.Item item : found) {
-                    if (item.selfBuild == 0) {
-                        storeRow(item.name, item);
-                        shown++;
-                    } else if (item.selfBuild > BuildConfig.VERSION_CODE
-                            && (update == null || item.selfBuild > update.selfBuild)) {
-                        update = item;
-                    }
-                }
-                if (update != null) storeRow("Cập nhật HT Store 1.0." + update.selfBuild, update);
-                if (shown == 0 && update == null) note("Kho chưa có ứng dụng nào.");
             });
         }).start();
     }
 
-    private void storeRow(String label, GitHubStore.Item item) {
-        Button b = button(label + "  ·  " + Formatter.formatFileSize(this, item.size), v -> download(item));
-        b.setGravity(Gravity.CENTER_VERTICAL | Gravity.START);
-        content.addView(b, rowParams());
+    private void card(LinearLayout row, GitHubStore.Item item) {
+        LinearLayout card = new LinearLayout(this);
+        card.setOrientation(LinearLayout.VERTICAL);
+        card.setFocusable(true);
+        card.setPadding(dp(3), dp(3), dp(3), dp(3));
+        card.setBackground(frame(false));
+        card.setOnFocusChangeListener((v, focus) -> {
+            v.setBackground(frame(focus));
+            v.animate().scaleX(focus ? 1.06f : 1f).scaleY(focus ? 1.06f : 1f).setDuration(120);
+        });
+        card.setOnClickListener(v -> download(item));
+
+        ImageView banner = new ImageView(this);
+        banner.setScaleType(ImageView.ScaleType.CENTER_CROP);
+        image(banner, item.banner);
+        card.addView(banner, new LinearLayout.LayoutParams(-1, dp(68)));
+
+        LinearLayout info = new LinearLayout(this);
+        info.setGravity(Gravity.CENTER_VERTICAL);
+        ImageView icon = new ImageView(this);
+        image(icon, item.icon);
+        info.addView(icon, new LinearLayout.LayoutParams(dp(22), dp(22)));
+        TextView label = new TextView(this);
+        label.setText(item.title + (item.version.isEmpty() ? "" : "\nPhiên bản: " + item.version));
+        label.setTextColor(Color.WHITE);
+        label.setTextSize(11);
+        label.setMaxLines(2);
+        label.setGravity(Gravity.CENTER);
+        info.addView(label, new LinearLayout.LayoutParams(0, -1, 1));
+        card.addView(info, new LinearLayout.LayoutParams(-1, dp(36)));
+
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(dp(132), -2);
+        lp.rightMargin = dp(14);
+        row.addView(card, lp);
+    }
+
+    private android.graphics.drawable.Drawable frame(boolean focus) {
+        android.graphics.drawable.GradientDrawable d = new android.graphics.drawable.GradientDrawable();
+        d.setColor(0x44FFFFFF);
+        d.setCornerRadius(dp(8));
+        if (focus) d.setStroke(dp(3), Color.WHITE);
+        return d;
+    }
+
+    private void image(ImageView view, String url) {
+        view.setImageResource(R.drawable.logo);
+        if (!url.startsWith("https://")) return;
+        view.setTag(url);
+        Bitmap cached = images.get(url);
+        if (cached != null) {
+            view.setImageBitmap(cached);
+            return;
+        }
+        loader.execute(() -> {
+            try (InputStream in = new java.net.URL(url).openStream()) {
+                Bitmap b = android.graphics.BitmapFactory.decodeStream(in);
+                if (b == null) return;
+                if (b.getWidth() > 480) {
+                    b = Bitmap.createScaledBitmap(b, 480, Math.max(1, b.getHeight() * 480 / b.getWidth()), true);
+                }
+                final Bitmap small = b;
+                runOnUiThread(() -> {
+                    images.put(url, small);
+                    if (url.equals(view.getTag())) view.setImageBitmap(small);
+                });
+            } catch (IOException | RuntimeException ignored) {
+                // Keep the logo as placeholder.
+            }
+        });
     }
 
     private void download(GitHubStore.Item item) {

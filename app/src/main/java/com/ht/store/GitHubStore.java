@@ -25,13 +25,75 @@ final class GitHubStore {
 
     static final class Item {
         String name;
+        String title;
         String url;
         long size;
+        String category = "Ứng dụng khác", version = "", icon = "", banner = "";
         /** Build number if this file is HT Store itself, otherwise 0. */
         int selfBuild;
     }
 
     private GitHubStore() {}
+
+    static final class Catalog {
+        String notice = "Chào mừng đến với HT Store";
+        List<Item> apps = new ArrayList<>();
+        Item update;
+    }
+
+    /** Blocking. Release files, arranged by catalog.json in the repository root if present. */
+    static Catalog catalog() throws IOException {
+        Catalog result = new Catalog();
+        List<Item> files = new ArrayList<>();
+        for (Item item : list()) {
+            if (item.selfBuild == 0) files.add(item);
+            else if (item.selfBuild > BuildConfig.VERSION_CODE
+                    && (result.update == null || item.selfBuild > result.update.selfBuild)) {
+                result.update = item;
+            }
+        }
+        try {
+            HttpURLConnection c = open("https://raw.githubusercontent.com/"
+                    + BuildConfig.STORE_REPO + "/HEAD/catalog.json");
+            try (InputStream in = c.getInputStream()) {
+                ByteArrayOutputStream out = new ByteArrayOutputStream();
+                copy(in, out);
+                JSONObject json = new JSONObject(out.toString("UTF-8"));
+                result.notice = json.optString("notice", result.notice);
+                JSONArray apps = json.optJSONArray("apps");
+                for (int i = 0; apps != null && i < apps.length(); i++) {
+                    JSONObject a = apps.getJSONObject(i);
+                    Item item = null;
+                    String file = a.optString("file");
+                    for (Item f : files) if (f.name.equals(file)) item = f;
+                    if (item != null) {
+                        files.remove(item);
+                    } else {
+                        String url = a.optString("url");
+                        if (!url.startsWith("https://")) continue;
+                        item = new Item();
+                        item.url = url;
+                        item.name = UploadServer.safeName(file.isEmpty()
+                                ? url.substring(url.lastIndexOf('/') + 1) : file);
+                        if (item.name == null) continue;
+                    }
+                    item.category = a.optString("category", item.category);
+                    item.version = a.optString("version");
+                    item.icon = a.optString("icon");
+                    item.banner = a.optString("banner");
+                    String title = a.optString("name");
+                    item.title = title.isEmpty() ? item.name : title;
+                    result.apps.add(item);
+                }
+            } finally {
+                c.disconnect();
+            }
+        } catch (IOException | JSONException e) {
+            result.notice = "Chưa đọc được catalog.json, đang hiển thị file trong Releases";
+        }
+        result.apps.addAll(files);
+        return result;
+    }
 
     /** Blocking. */
     static List<Item> list() throws IOException {
@@ -51,6 +113,7 @@ final class GitHubStore {
                     // Also drops any path characters before the name is used as a file name.
                     item.name = UploadServer.safeName(a.getString("name"));
                     if (item.name == null) continue;
+                    item.title = item.name;
                     item.url = a.getString("browser_download_url");
                     item.size = a.getLong("size");
                     Matcher m = SELF.matcher(item.name);
@@ -75,7 +138,7 @@ final class GitHubStore {
             try (InputStream in = c.getInputStream(); OutputStream out = new FileOutputStream(part)) {
                 copy(in, out);
             }
-            if (part.length() != item.size) throw new IOException("Tải chưa đủ file");
+            if (item.size > 0 && part.length() != item.size) throw new IOException("Tải chưa đủ file");
             if (!part.renameTo(target)) throw new IOException("Không lưu được file");
             return target;
         } finally {
