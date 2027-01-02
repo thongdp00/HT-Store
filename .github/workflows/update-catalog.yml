@@ -26,6 +26,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -36,17 +39,22 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           RELEASE_TAG: ${{ inputs.release_tag || 'apps' }}
+          KEEP_MISSING_APPS: "1"
         run: python .github/scripts/update_catalog.py
 
       - name: Commit and push updated catalog.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -f "$CATALOG_PATH" ] && [[ -n $(git status --porcelain "$CATALOG_PATH") ]]; then
-            git add "$CATALOG_PATH"
-            git commit -m "chore: update ${CATALOG_PATH} after release changes"
-            git pull --rebase origin "${{ github.ref_name }}"
-            git push
-          else
+
+          if [ ! -f "$CATALOG_PATH" ] || [ -z "$(git status --porcelain "$CATALOG_PATH")" ]; then
             echo "Không có thay đổi ở ${CATALOG_PATH}."
+            exit 0
           fi
+
+          git add "$CATALOG_PATH"
+          git commit -m "chore: update ${CATALOG_PATH} after release changes"
+
+          git fetch origin "${{ github.ref_name }}"
+          git rebase "origin/${{ github.ref_name }}"
+          git push origin "HEAD:${{ github.ref_name }}"
