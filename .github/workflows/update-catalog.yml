@@ -3,11 +3,6 @@ name: Auto Clean Old APKs & Update Catalog
 on:
   workflow_dispatch:
     inputs:
-      catalog_path:
-        description: "Đường dẫn catalog.json (để trống để tự dò app/catalog.json hoặc catalog.json)"
-        required: false
-        default: ""
-        type: string
       release_tag:
         description: "Tag của Release chứa file APK"
         required: false
@@ -26,6 +21,8 @@ concurrency:
 jobs:
   update-catalog:
     runs-on: ubuntu-latest
+    env:
+      CATALOG_PATH: catalog.json
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -36,33 +33,20 @@ jobs:
           python-version: "3.11"
 
       - name: Run catalog updater
-        id: run_updater
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           RELEASE_TAG: ${{ inputs.release_tag || 'apps' }}
-          CATALOG_PATH: ${{ inputs.catalog_path || '' }}
-        run: |
-          python scripts/update_catalog.py | tee updater.log
-          TARGET_PATH=$(sed -n 's/.*Path=\([^,]*\).*/\1/p' updater.log | tail -n 1)
-          if [ -z "$TARGET_PATH" ]; then
-            if [ -f "app/catalog.json" ]; then
-              TARGET_PATH="app/catalog.json"
-            else
-              TARGET_PATH="catalog.json"
-            fi
-          fi
-          echo "target_path=$TARGET_PATH" >> "$GITHUB_OUTPUT"
+        run: python .github/scripts/update_catalog.py
 
       - name: Commit and push updated catalog.json
-        env:
-          TARGET_PATH: ${{ steps.run_updater.outputs.target_path }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -f "$TARGET_PATH" ] && [[ -n $(git status --porcelain "$TARGET_PATH") ]]; then
-            git add "$TARGET_PATH"
-            git commit -m "chore: update ${TARGET_PATH} after release changes"
+          if [ -f "$CATALOG_PATH" ] && [[ -n $(git status --porcelain "$CATALOG_PATH") ]]; then
+            git add "$CATALOG_PATH"
+            git commit -m "chore: update ${CATALOG_PATH} after release changes"
+            git pull --rebase origin "${{ github.ref_name }}"
             git push
           else
-            echo "Không có thay đổi ở ${TARGET_PATH}."
+            echo "Không có thay đổi ở ${CATALOG_PATH}."
           fi
