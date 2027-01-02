@@ -515,7 +515,7 @@
       "name": "VXM Karaoke",
       "version": "2.0.1",
       "category": "Giải trí",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/viet-karaoke.png",
       "file": "VXM.Karaoke.2.0.1.apk",
       "size": "6.32 MB",
       "sha256": "dfb3cd85aae501cb208a02a66da04b5c886f761e805c0b2f08dbdd218173a013",
