@@ -460,17 +460,7 @@
       "size": "63.8 MB",
       "sha256": "d92d667768ca5a7cffaed0a450734f7ee0fd12457ba628a6b6c64aff32c83faa",
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/vAppTV.1.0.2.apk"
-    },
-    {
-      "name": "Vi t Xiaomi Store",
-      "version": "2.0",
-      "category": "Ứng dụng khác",
-      "icon": "",
-      "file": "Vi.t.Xiaomi.Store.2.0.apk",
-      "size": "465 KB",
-      "sha256": "96995b698a276dbceb0fca83b6b83d605d389e49c32a7c4ced01582485eb72b1",
-      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Vi.t.Xiaomi.Store.2.0.apk"
-    },
+     },
     {
       "name": "Vimu Media Player",
       "version": "12.00",
