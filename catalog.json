@@ -4,7 +4,7 @@
     {
       "name": "Aptoide TV",
       "version": "5.1.3",
-      "category": "Ứng dụng khác",
+      "category": "Kho ứng dụng",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/aptoide-tv.png",
       "file": "Aptoide.TV.5.1.3.apk",
       "size": "11.5 MB",
@@ -14,7 +14,7 @@
     {
       "name": "atvTools",
       "version": "1.3.0",
-      "category": "Ứng dụng khác",
+      "category": "Tiện ích",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/atvtools.webp",
       "file": "atvTools.1.3.0.apk",
       "size": "44.7 MB",
@@ -24,7 +24,7 @@
     {
       "name": "Ban phim Android TV",
       "version": "1.4.3.190711",
-      "category": "Ứng dụng khác",
+      "category": "Tiện ích",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ban-phim-android-tv.png",
       "file": "Ban.phim.Android.TV.1.4.3.190711.apk",
       "size": "2.53 MB",
@@ -34,7 +34,7 @@
     {
       "name": "Beecube Store",
       "version": "3.5",
-      "category": "Ứng dụng khác",
+      "category": "Kho ứng dụng",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/beecube-store.png",
       "file": "Beecube.Store.3.5.apk",
       "size": "7.13 MB",
@@ -44,7 +44,7 @@
     {
       "name": "CloudStream",
       "version": "4.9.1-PRE",
-      "category": "Ứng dụng khác",
+      "category": "Phim truyện",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/cloudstream.png",
       "file": "CloudStream.4.9.1-PRE.apk",
       "size": "76 MB",
@@ -54,17 +54,17 @@
     {
       "name": "Coccoc Browser Lite",
       "version": "1.6",
-      "category": "Ứng dụng khác",
+      "category": "Trình phát video,duyệt web",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/coccoc-browser-lite.png",
       "file": "Coccoc.Browser.Lite.1.6.apk",
-      "size": "5.70 MB",
+      "size": "5.7 MB",
       "sha256": "76303f53ae27ba70fd61ae7fda3ab15bbeca685673245d7b18f9660f6f933c58",
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Coccoc.Browser.Lite.1.6.apk"
     },
     {
       "name": "DL Store",
       "version": "16.0.5",
-      "category": "Ứng dụng khác",
+      "category": "Kho ứng dụng",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/dlstore.jpg",
       "file": "DL.Store.16.0.5.apk",
       "size": "4.43 MB",
@@ -74,7 +74,7 @@
     {
       "name": "DL Tivi",
       "version": "16.0.2",
-      "category": "Ứng dụng khác",
+      "category": "Truyền hình",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/dl-tivi.jpg",
       "file": "DL.Tivi.16.0.2.apk",
       "size": "8.92 MB",
@@ -84,7 +84,7 @@
     {
       "name": "DVT Smart Karaoke 4K",
       "version": "1.0.1",
-      "category": "Ứng dụng khác",
+      "category": "Giải trí",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/dvt-smart-karaoke-4k.png",
       "file": "DVT.Smart.Karaoke.4K.1.0.1.apk",
       "size": "28.9 MB",
@@ -94,7 +94,7 @@
     {
       "name": "DVTStore",
       "version": "3.4",
-      "category": "Ứng dụng khác",
+      "category": "Kho ứng dụng",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/dvtstore.png",
       "file": "DVTStore.3.4.apk",
       "size": "530 KB",
@@ -104,27 +104,27 @@
     {
       "name": "Ferrari Downloader",
       "version": "1.5.1-ForGoogleAndroidDevices",
-      "category": "Ứng dụng khác",
+      "category": "Tiện ích",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ferrari-downloader.png",
       "file": "Ferrari.Downloader.1.5.1-ForGoogleAndroidDevices.apk",
-      "size": "5.60 MB",
+      "size": "5.6 MB",
       "sha256": "4ff9cd2b34e3799f62ec5324a0d3aa80bbc8fb94e1fc14bfb62f172bc1f808a2",
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Ferrari.Downloader.1.5.1-ForGoogleAndroidDevices.apk"
     },
     {
       "name": "File Manager +",
       "version": "3.7.2",
-      "category": "Ứng dụng khác",
-      "icon": "",
+      "category": "Quản lý file,Launcher",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/file-manager-plus.jpg",
       "file": "File.Manager.+.3.7.2.apk",
       "size": "29.2 MB",
       "sha256": "cf99989e09635c9923169c81567c03ea692ac9b768475bc3aa808340a78e9460",
-      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/File.Manager.%2B.3.7.2.apk"
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/File.Manager.+.3.7.2.apk"
     },
     {
       "name": "FPT Play",
       "version": "7.34.13",
-      "category": "Ứng dụng khác",
+      "category": "Truyền hình",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/fpt-play.jpg",
       "file": "FPT.Play.7.34.13.apk",
       "size": "63.1 MB",
@@ -139,12 +139,12 @@
       "file": "Get.Out.VIP+F.apk",
       "size": "15 MB",
       "sha256": "dac01fe384de3c0a37c33750261f6be16981f98d59bb582cf2e17cdde0398d5d",
-      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Get.Out.VIP%2BF.apk"
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Get.Out.VIP+F.apk"
     },
     {
       "name": "HiPhim",
       "version": "1.24.0",
-      "category": "Ứng dụng khác",
+      "category": "Phim truyện",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/hiphim.png",
       "file": "HiPhim.1.24.0.apk",
       "size": "5.31 MB",
@@ -154,7 +154,7 @@
     {
       "name": "HT Karaoke",
       "version": "2.0.0",
-      "category": "Ứng dụng khác",
+      "category": "Giải trí",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ht-karaoke.png",
       "file": "HT.Karaoke.2.0.0.apk",
       "size": "10.8 MB",
@@ -163,18 +163,18 @@
     },
     {
       "name": "HT Launcher",
-      "version": "2.0.0",
-      "category": "Ứng dụng khác",
-      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/HT%20Launcher.png",
-      "file": "HT.Launcher.2.0.0.apk",
-      "size": "1.12 MB",
-      "sha256": "224ab4b0628795fc5eedb4475985873aa0c7b9ccb8022bfe58408b344068c133",
-      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/HT.Launcher.2.0.0.apk"
+      "version": "1.4.0",
+      "category": "Quản lý file,Launcher",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ht-launcher.png",
+      "file": "HT.Launcher.1.4.0.apk",
+      "size": "822 KB",
+      "sha256": "4dd0e38efd9635e2581fb17ebc3df662ec76e05635d9590a5c22b697dc081bd0",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/HT.Launcher.1.4.0.apk"
     },
     {
       "name": "HT Sports",
       "version": "1.0",
-      "category": "Ứng dụng khác",
+      "category": "Thể thao",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ht-sports.png",
       "file": "HT.Sports.1.0.apk",
       "size": "3.06 MB",
@@ -184,8 +184,8 @@
     {
       "name": "HT Store",
       "version": "1.0.26",
-      "category": "Ứng dụng khác",
-      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/HT%20STORE.webp",
+      "category": "Kho ứng dụng",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ht-store.png",
       "file": "HT.Store.1.0.26.apk",
       "size": "545 KB",
       "sha256": "3eb4e349f52e25da524c6ae24c59253efac2f639dd9d55ba71aca4d7101da6b1",
@@ -194,7 +194,7 @@
     {
       "name": "HT TV",
       "version": "2.0",
-      "category": "Ứng dụng khác",
+      "category": "Truyền hình",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ht-tv.png",
       "file": "HT.TV.2.0.apk",
       "size": "2.21 MB",
@@ -204,7 +204,7 @@
     {
       "name": "HT Voice",
       "version": "1.0.0",
-      "category": "Ứng dụng khác",
+      "category": "Tiện ích",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ht-voice.png",
       "file": "HT.Voice.1.0.0.apk",
       "size": "14 MB",
@@ -222,9 +222,9 @@
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/iMedia.TV.25.08.06.B.apk"
     },
     {
-      "name": "K TV",
+      "name": "K-TV",
       "version": "2.5",
-      "category": "Ứng dụng khác",
+      "category": "Truyền hình",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/k-tv.png",
       "file": "K-TV.2.5.apk",
       "size": "14.8 MB",
@@ -234,7 +234,7 @@
     {
       "name": "Kiki",
       "version": "24.01.01",
-      "category": "Ứng dụng khác",
+      "category": "Tiện ích",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/kiki.jpg",
       "file": "Kiki_24.01.01.apk",
       "size": "14.7 MB",
@@ -244,17 +244,17 @@
     {
       "name": "LeanKey Keyboard Pro",
       "version": "6.1.20",
-      "category": "Ứng dụng khác",
+      "category": "Tiện ích",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/leankey-keyboard-pro.png",
       "file": "LeanKey.Keyboard.Pro.6.1.20.apk",
-      "size": "4 MB",
+      "size": "4.03 MB",
       "sha256": "a2be6ddcf917313263869d0ab044feb8710c0dd970200316ced17b6758d08351",
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/LeanKey.Keyboard.Pro.6.1.20.apk"
     },
     {
       "name": "MStore",
       "version": "3.9.1",
-      "category": "Ứng dụng khác",
+      "category": "Kho ứng dụng",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/mstore.png",
       "file": "MStore.3.9.1.apk",
       "size": "29.6 MB",
@@ -274,7 +274,7 @@
     {
       "name": "Nuvio",
       "version": "2.0.3",
-      "category": "Ứng dụng khác",
+      "category": "Phim truyện",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/nuvio.jpg",
       "file": "Nuvio.2.0.3.apk",
       "size": "72.2 MB",
@@ -284,7 +284,7 @@
     {
       "name": "Projectivy Launcher",
       "version": "4.71",
-      "category": "Ứng dụng khác",
+      "category": "Quản lý file,Launcher",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/projectivy-launcher.png",
       "file": "Projectivy.Launcher.4.71.apk",
       "size": "14.8 MB",
@@ -292,19 +292,19 @@
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Projectivy.Launcher.4.71.apk"
     },
     {
-      "name": "R p Nha",
+      "name": "Rạp Nhà",
       "version": "1.7.4",
       "category": "Phim truyện",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/rapnha.png.png",
       "file": "R.p.Nha.1.7.4.apk",
-      "size": "6 MB",
+      "size": "5.96 MB",
       "sha256": "33a9ea617456bf65bb212a382cfc5a57dd81392e8ac4b273157a82b6da787d69",
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/R.p.Nha.1.7.4.apk"
     },
     {
       "name": "RC2415Y",
       "version": "2.1",
-      "category": "Ứng dụng khác",
+      "category": "Tiện ích",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/rc2415y.png",
       "file": "RC2415Y.2.1.apk",
       "size": "5.83 MB",
@@ -314,7 +314,7 @@
     {
       "name": "Remote ATV",
       "version": "5.0.6",
-      "category": "Ứng dụng khác",
+      "category": "Tiện ích",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/remote-atv.png",
       "file": "Remote.ATV.5.0.6.apk",
       "size": "19.6 MB",
@@ -324,7 +324,7 @@
     {
       "name": "SmartTube",
       "version": "32.97",
-      "category": "Ứng dụng khác",
+      "category": "Giải trí",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/smarttube.png",
       "file": "SmartTube.32.97.apk",
       "size": "24.5 MB",
@@ -334,7 +334,7 @@
     {
       "name": "Sparkle TV",
       "version": "2.3.1",
-      "category": "Ứng dụng khác",
+      "category": "Truyền hình",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/sparkle-tv.jpg",
       "file": "Sparkle.TV.2.3.1.apk",
       "size": "14.5 MB",
@@ -344,7 +344,7 @@
     {
       "name": "SportzX",
       "version": "3.2",
-      "category": "Ứng dụng khác",
+      "category": "Thể thao",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/sportzx.jpg",
       "file": "SportzX.3.2.apk",
       "size": "19.9 MB",
@@ -352,19 +352,9 @@
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/SportzX.3.2.apk"
     },
     {
-      "name": "Stremio",
-      "version": "apk+",
-      "category": "Ứng dụng khác",
-      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/stremio.png",
-      "file": "Stremio.apk+",
-      "size": "77.9 MB",
-      "sha256": "214d3fc8f08465a9da7beb73f6b44b5c7ae9474bb1156909afa8d8e1e3419107",
-      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Stremio.apk%2B"
-    },
-    {
       "name": "Super OK",
       "version": "4.7",
-      "category": "Ứng dụng khác",
+      "category": "Giải trí",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/super-ok.png",
       "file": "Super.OK.4.7.apk",
       "size": "59.9 MB",
@@ -372,7 +362,7 @@
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Super.OK.4.7.apk"
     },
     {
-      "name": "T t c APP",
+      "name": "Tất cả APP",
       "version": "1.0",
       "category": "Tiện ích",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ttc-app.png",
@@ -384,7 +374,7 @@
     {
       "name": "TiviMate",
       "version": "2.1.5",
-      "category": "Ứng dụng khác",
+      "category": "Truyền hình",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/tivimate.png",
       "file": "TiviMate.2.1.5.apk",
       "size": "8.58 MB",
@@ -392,7 +382,7 @@
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/TiviMate.2.1.5.apk"
     },
     {
-      "name": "Trinh quan ly ho tro tiep can",
+      "name": "Trình quản lý hỗ trợ tiếp cận",
       "version": "1.8",
       "category": "Tiện ích",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/trinh-quan-ly-ho-tro-tiep-can.png",
@@ -404,27 +394,27 @@
     {
       "name": "TV Bro",
       "version": "1.8.4",
-      "category": "Ứng dụng khác",
+      "category": "Trình phát video,duyệt web",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/tv-bro.png",
       "file": "TV.Bro.1.8.4.apk",
       "size": "6.21 MB",
       "sha256": "ff4ca5d81880138e0876e1425220ee32698888f6263329605f073500cae6128d",
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/TV.Bro.1.8.4.apk"
     },
-    {
-      "name": "TV Store",
-      "version": "2.0.3",
-      "category": "Ứng dụng khác",
-      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/tv-store.png",
-      "file": "TV.Store.2.0.3.apk",
-      "size": "7.17 MB",
-      "sha256": "c3f33e3dfc9c794f2107524fbb599565301bdd6540d911b441464ce5408e864d",
-      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/TV.Store.2.0.3.apk"
+    { 
+      "name": "Stremio",
+      "version": "apk+",
+      "category": "Phim truyện",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/stremio.png",
+      "file": "Stremio.apk+",
+      "size": "77.9 MB",
+      "sha256": "214d3fc8f08465a9da7beb73f6b44b5c7ae9474bb1156909afa8d8e1e3419107",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Stremio.apk+"
     },
     {
       "name": "TV360",
       "version": "6.3.1",
-      "category": "Ứng dụng khác",
+      "category": "Truyền hình",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/tv360.png",
       "file": "TV360.6.3.1.apk",
       "size": "57.5 MB",
@@ -432,9 +422,19 @@
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/TV360.6.3.1.apk"
     },
     {
+      "name": "TV Store",
+      "version": "2.0.3",
+      "category": "Kho ứng dụng",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/tv-store.png",
+      "file": "TV.Store.2.0.3.apk",
+      "size": "7.17 MB",
+      "sha256": "c3f33e3dfc9c794f2107524fbb599565301bdd6540d911b441464ce5408e864d",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/TV.Store.2.0.3.apk"
+    },
+    {
       "name": "vAppTV",
       "version": "1.0.2",
-      "category": "Ứng dụng khác",
+      "category": "Truyền hình",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/vapptv.jpg",
       "file": "vAppTV.1.0.2.apk",
       "size": "63.8 MB",
@@ -444,7 +444,7 @@
     {
       "name": "Vimu Media Player",
       "version": "12.00",
-      "category": "Ứng dụng khác",
+      "category": "Trình phát video,duyệt web",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/vimu-media-player.png",
       "file": "Vimu.Media.Player.12.00.apk",
       "size": "59.5 MB",
@@ -454,7 +454,7 @@
     {
       "name": "VLC",
       "version": "3.7.0",
-      "category": "Ứng dụng khác",
+      "category": "Trình phát video,duyệt web",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/vlc.png",
       "file": "VLC.3.7.0.apk",
       "size": "45 MB",
@@ -462,9 +462,9 @@
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/VLC.3.7.0.apk"
     },
     {
-      "name": "X plore",
+      "name": "X-plore",
       "version": "4.46.12",
-      "category": "Ứng dụng khác",
+      "category": "Quản lý file,Launcher",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/x-plore.png",
       "file": "X-plore_4.46.12.apk",
       "size": "13.2 MB",
@@ -473,8 +473,18 @@
     },
     {
       "name": "YouTube",
+      "version": "1.10.1",
+      "category": "Giải trí",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/youtube.png",
+      "file": "YouTube.1.10.1.apk",
+      "size": "37.4 MB",
+      "sha256": "0a55e97db97eec8e6f860b072c26e1c9f0d0dc628ba0aa7146e7f6cba85ba0e7",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/YouTube.1.10.1.apk"
+    },
+    {
+      "name": "YouTube",
       "version": "2.0.3",
-      "category": "Ứng dụng khác",
+      "category": "Giải trí",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/youtube.png",
       "file": "YouTube.2.0.3.apk",
       "size": "76.6 MB",
@@ -484,7 +494,7 @@
     {
       "name": "Youtube TV",
       "version": "1.0.3",
-      "category": "Ứng dụng khác",
+      "category": "Giải trí",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/youtube-tv.png",
       "file": "Youtube.TV.1.0.3.apk",
       "size": "29.8 MB",
