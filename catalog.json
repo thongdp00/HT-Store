@@ -163,13 +163,13 @@
     },
     {
       "name": "HT Launcher",
-      "version": "2.0.0",
+      "version": "2.6.0",
       "category": "Quản lý file,Launcher",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ht-launcher.png",
-      "file": "HT.Launcher.2.0.0.apk",
-      "size": "1.12 MB",
-      "sha256": "224ab4b0628795fc5eedb4475985873aa0c7b9ccb8022bfe58408b344068c133",
-      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/HT.Launcher.2.0.0.apk"
+      "file": "HT.Launcher.2.6.0.apk",
+      "size": "1.13 MB",
+      "sha256": "c0623f8a69602d2147b360009e636f38e0b6caa4810d103e74b92bdd2998b483",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/HT.Launcher.2.6.0.apk"
     },
     {
       "name": "HT Sports",
