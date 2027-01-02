@@ -42,6 +42,16 @@
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Beecube.Store.3.5.apk"
     },
     {
+      "name": "Cinema 4K TV",
+      "version": "1.2.2",
+      "category": "Ứng dụng khác",
+      "icon": "",
+      "file": "Cinema.4K.TV.1.2.2.apk",
+      "size": "905 KB",
+      "sha256": "a26fe1dcdaf25e85c306d9808f65aa93a581909eca4f356d389f0e761b305515",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Cinema.4K.TV.1.2.2.apk"
+    },
+    {
       "name": "CloudStream",
       "version": "4.9.1-PRE",
       "category": "Phim truyện",
@@ -323,13 +333,13 @@
     },
     {
       "name": "SmartTube",
-      "version": "32.97",
+      "version": "33.07",
       "category": "Giải trí",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/smarttube.png",
-      "file": "SmartTube.32.97.apk",
+      "file": "SmartTube.33.07.apk",
       "size": "24.5 MB",
-      "sha256": "fd5da3b3c83818431bcd994a44ecc3f5a4a8d8605d16ba40ab8fabf5f83d1f9f",
-      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/SmartTube.32.97.apk"
+      "sha256": "4e620dbde3ce42f0ff5dd9ec09136f044aaa9971e7a7ede57f9cb7f9ac8e9dd7",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/SmartTube.33.07.apk"
     },
     {
       "name": "Sparkle TV",
@@ -392,6 +402,16 @@
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Trinh.quan.ly.ho.tro.tiep.can.1.8.apk"
     },
     {
+      "name": "TS Tube",
+      "version": "26.04.01021",
+      "category": "Ứng dụng khác",
+      "icon": "",
+      "file": "TS.Tube.26.04.01021.apk",
+      "size": "27.7 MB",
+      "sha256": "f356bba0a8a3ed789baa7788c66118b2f7c4cb0672ff9216c7545d3ae55a455a",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/TS.Tube.26.04.01021.apk"
+    },
+    {
       "name": "TV Bro",
       "version": "1.8.4",
       "category": "Trình phát video,duyệt web",
@@ -442,6 +462,16 @@
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/vAppTV.1.0.2.apk"
     },
     {
+      "name": "Vi t Xiaomi Store",
+      "version": "2.0",
+      "category": "Ứng dụng khác",
+      "icon": "",
+      "file": "Vi.t.Xiaomi.Store.2.0.apk",
+      "size": "465 KB",
+      "sha256": "96995b698a276dbceb0fca83b6b83d605d389e49c32a7c4ced01582485eb72b1",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Vi.t.Xiaomi.Store.2.0.apk"
+    },
+    {
       "name": "Vimu Media Player",
       "version": "12.00",
       "category": "Trình phát video,duyệt web",
@@ -460,6 +490,26 @@
       "size": "45 MB",
       "sha256": "68c4af175db2895b6045209ae01853c28b0fbb230c363bafc358c18de0cc88be",
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/VLC.3.7.0.apk"
+    },
+    {
+      "name": "VXM Cinema AI",
+      "version": "1.4",
+      "category": "Ứng dụng khác",
+      "icon": "",
+      "file": "VXM.Cinema.AI.1.4.apk",
+      "size": "603 KB",
+      "sha256": "a99b713db6e846921577caecdf7ba35bc2625eeada3de3246e049962a0b67f4f",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/VXM.Cinema.AI.1.4.apk"
+    },
+    {
+      "name": "VXM Karaoke",
+      "version": "2.0.1",
+      "category": "Ứng dụng khác",
+      "icon": "",
+      "file": "VXM.Karaoke.2.0.1.apk",
+      "size": "6.32 MB",
+      "sha256": "dfb3cd85aae501cb208a02a66da04b5c886f761e805c0b2f08dbdd218173a013",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/VXM.Karaoke.2.0.1.apk"
     },
     {
       "name": "X-plore",
