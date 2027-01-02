@@ -1,16 +1,28 @@
 name: Auto Clean Old APKs & Update Catalog
 
 on:
-  workflow_dispatch: # Cho phép bấm nút chạy thủ công trong tab Actions
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Tag của Release chứa file APK"
+        required: false
+        default: "apps"
+        type: string
   schedule:
-    - cron: "*/30 * * * *" # Tự động kiểm tra mỗi 30 phút (có thể đổi thành 0 * * * * cho mỗi giờ)
+    - cron: "*/30 * * * *"
 
 permissions:
-  contents: write # Bắt buộc để xóa asset trên Release và push catalog.json
+  contents: write
+
+concurrency:
+  group: update-catalog-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   update-catalog:
     runs-on: ubuntu-latest
+    env:
+      CATALOG_PATH: catalog.json
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -20,19 +32,20 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Clean old APKs and regenerate catalog.json
+      - name: Run catalog updater
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python .github/scripts/update_catalog.py
+          RELEASE_TAG: ${{ inputs.release_tag || 'apps' }}
+        run: python scripts/update_catalog.py
 
-      - name: Commit and push catalog.json if changed
+      - name: Commit and push updated catalog.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [[ -n $(git status --porcelain catalog.json) ]]; then
-            git add catalog.json
-            git commit -m "chore: update catalog.json after release changes"
+          if [ -f "$CATALOG_PATH" ] && [[ -n $(git status --porcelain "$CATALOG_PATH") ]]; then
+            git add "$CATALOG_PATH"
+            git commit -m "chore: update ${CATALOG_PATH} after release changes"
             git push
           else
-            echo "catalog.json không có thay đổi."
+            echo "Không có thay đổi ở ${CATALOG_PATH}."
           fi
