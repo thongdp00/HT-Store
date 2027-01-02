@@ -113,7 +113,7 @@
     },
     {
       "name": "Ferrari Downloader",
-      "version": "1.5.1",
+      "version": "1.5.1-ForGoogleAndroidDevices",
       "category": "Tiện ích",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ferrari-downloader.png",
       "file": "Ferrari.Downloader.1.5.1-ForGoogleAndroidDevices.apk",
@@ -143,7 +143,7 @@
     },
     {
       "name": "Get Out VIP+F",
-      "version": "VIP+F",
+      "version": "1.0",
       "category": "Thể thao",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/get-out-vipf.png",
       "file": "Get.Out.VIP+F.apk",
@@ -196,10 +196,10 @@
       "version": "1.1.0",
       "category": "Kho ứng dụng",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ht-store.png",
-      "file": "HT.Store.1.1.0.apk",
-      "size": "545 KB",
-      "sha256": "458bc4c8735fefd682923d3c749256415460d031b6f2b1f255d1cde0f4dd7575",
-      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/HT.Store.1.1.0.apk"
+      "file": "HT-Store-1.1.0.apk",
+      "size": "604 KB",
+      "sha256": "34d5bc47b28bcbb8bb15fe13fd748bc0a6623b9c081a1fae3da911f9e24040f6",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/HT-Store-1.1.0.apk"
     },
     {
       "name": "HT TV",
@@ -273,7 +273,7 @@
     },
     {
       "name": "MX Player",
-      "version": "v3.0.13",
+      "version": "v3.0.13.Premium",
       "category": "Trình phát video,duyệt web",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/mx-player.webp",
       "file": "MX.Player.v3.0.13.Premium.apk",
@@ -462,10 +462,10 @@
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/vAppTV.1.0.2.apk"
     },
     {
-      "name": "Việt Xiaomi Store",
+      "name": "Vi t Xiaomi Store",
       "version": "2.0",
-      "category": "Kho ứng dụng",
-      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/viet-store.png",
+      "category": "Ứng dụng khác",
+      "icon": "",
       "file": "Vi.t.Xiaomi.Store.2.0.apk",
       "size": "465 KB",
       "sha256": "96995b698a276dbceb0fca83b6b83d605d389e49c32a7c4ced01582485eb72b1",
@@ -480,6 +480,16 @@
       "size": "59.5 MB",
       "sha256": "a0d137a1c4a7fa718e486273e618d4a2bcbce918597a3dcaec1c1f3b928b60dc",
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Vimu.Media.Player.12.00.apk"
+    },
+    {
+      "name": "Việt Xiaomi Store",
+      "version": "2.0",
+      "category": "Kho ứng dụng",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/viet-store.png",
+      "file": "Vi.t.Xiaomi.Store.2.0.apk",
+      "size": "465 KB",
+      "sha256": "96995b698a276dbceb0fca83b6b83d605d389e49c32a7c4ced01582485eb72b1",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Vi.t.Xiaomi.Store.2.0.apk"
     },
     {
       "name": "VLC",
