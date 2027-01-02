@@ -31,35 +31,32 @@ jobs:
         run: |
           if [ -n "$KEYSTORE_BASE64" ]; then
             echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/htstore.jks"
-            echo "KEYSTORE_PATH=$RUNNER_TEMP/htstore.jks" >> "$GITHUB_ENV"
+            echo "KEYSTORE_FILE=$RUNNER_TEMP/htstore.jks" >> "$GITHUB_ENV"
+          else
+            echo "::warning::No KEYSTORE_BASE64 secret, signing with a temporary debug key."
           fi
 
-      - name: Build Release / Debug APK
+      - name: Test and build
         env:
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
-          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
-          if [ -n "$KEYSTORE_PATH" ]; then
-            gradle assembleRelease --no-daemon
-            cp app/build/outputs/apk/release/app-release.apk HT-Store-1.1.0.apk
-          else
-            gradle assembleDebug --no-daemon
-            cp app/build/outputs/apk/debug/app-debug.apk HT-Store-1.1.0.apk
-          fi
+          gradle --no-daemon :app:testReleaseUnitTest :app:assembleRelease
+          mkdir -p dist
+          cp app/build/outputs/apk/release/app-release.apk dist/HTStore-1.0.${GITHUB_RUN_NUMBER}.apk
 
-      - name: Upload APK artifact
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
-          name: HT-Store-1.1.0
-          path: HT-Store-1.1.0.apk
+          name: HTStore-apk
+          path: dist/*.apk
 
-      - name: Upload APK to Release "apps"
-        if: github.event_name != 'pull_request'
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: apps
-          name: HT Store 1.1.0
-          files: HT-Store-1.1.0.apk
+      # Releases are what the app reads: "apps" holds your APK files, "build-N" is the HT Store update.
+      - name: Publish releases
+        if: github.event_name != 'pull_request' && github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view apps >/dev/null 2>&1 || gh release create apps --title "Kho ứng dụng" --notes "Kéo thả APK, APK+, ZIP vào đây." --latest=false
+          if [ -n "$KEYSTORE_FILE" ]; then
+            gh release create "build-$GITHUB_RUN_NUMBER" dist/*.apk --title "HT Store 1.0.$GITHUB_RUN_NUMBER" --generate-notes
+          fi
