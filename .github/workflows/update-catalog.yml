@@ -1,27 +1,12 @@
 name: Auto Clean Old APKs & Update Catalog
 
 on:
-  workflow_dispatch:
-    inputs:
-      catalog_path:
-        description: "Đường dẫn catalog.json (để trống để tự dò app/catalog.json hoặc catalog.json)"
-        required: false
-        default: ""
-        type: string
-      release_tag:
-        description: "Tag của Release chứa file APK"
-        required: false
-        default: "apps"
-        type: string
+  workflow_dispatch: # Cho phép bấm nút chạy thủ công trong tab Actions
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "*/30 * * * *" # Tự động kiểm tra mỗi 30 phút (có thể đổi thành 0 * * * * cho mỗi giờ)
 
 permissions:
-  contents: write
-
-concurrency:
-  group: update-catalog-${{ github.ref }}
-  cancel-in-progress: true
+  contents: write # Bắt buộc để xóa asset trên Release và push catalog.json
 
 jobs:
   update-catalog:
@@ -35,34 +20,19 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Run catalog updater
-        id: run_updater
+      - name: Clean old APKs and regenerate catalog.json
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          RELEASE_TAG: ${{ inputs.release_tag || 'apps' }}
-          CATALOG_PATH: ${{ inputs.catalog_path || '' }}
-        run: |
-          python scripts/update_catalog.py | tee updater.log
-          TARGET_PATH=$(sed -n 's/.*Path=\([^,]*\).*/\1/p' updater.log | tail -n 1)
-          if [ -z "$TARGET_PATH" ]; then
-            if [ -f "app/catalog.json" ]; then
-              TARGET_PATH="app/catalog.json"
-            else
-              TARGET_PATH="catalog.json"
-            fi
-          fi
-          echo "target_path=$TARGET_PATH" >> "$GITHUB_OUTPUT"
+        run: python .github/scripts/update_catalog.py
 
-      - name: Commit and push updated catalog.json
-        env:
-          TARGET_PATH: ${{ steps.run_updater.outputs.target_path }}
+      - name: Commit and push catalog.json if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -f "$TARGET_PATH" ] && [[ -n $(git status --porcelain "$TARGET_PATH") ]]; then
-            git add "$TARGET_PATH"
-            git commit -m "chore: update ${TARGET_PATH} after release changes"
+          if [[ -n $(git status --porcelain catalog.json) ]]; then
+            git add catalog.json
+            git commit -m "chore: update catalog.json after release changes"
             git push
           else
-            echo "Không có thay đổi ở ${TARGET_PATH}."
+            echo "catalog.json không có thay đổi."
           fi
