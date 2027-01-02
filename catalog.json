@@ -44,7 +44,7 @@
     {
       "name": "Cinema 4K TV",
       "version": "1.2.2",
-      "category": "Ứng dụng khác",
+      "category": "Phim truyện",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/cinema-4k-tv.png",
       "file": "Cinema.4K.TV.1.2.2.apk",
       "size": "905 KB",
@@ -404,7 +404,7 @@
     {
       "name": "TS Tube",
       "version": "26.04.01021",
-      "category": "Ứng dụng khác",
+      "category": "Giải trí",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/TS-Tube.png",
       "file": "TS.Tube.26.04.01021.apk",
       "size": "27.7 MB",
@@ -462,10 +462,10 @@
       "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/vAppTV.1.0.2.apk"
     },
     {
-      "name": "Vi t Xiaomi Store",
+      "name": "Việt Xiaomi Store",
       "version": "2.0",
-      "category": "Ứng dụng khác",
-      "icon": "",
+      "category": "Kho ứng dụng",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/viet-store.png",
       "file": "Vi.t.Xiaomi.Store.2.0.apk",
       "size": "465 KB",
       "sha256": "96995b698a276dbceb0fca83b6b83d605d389e49c32a7c4ced01582485eb72b1",
@@ -494,7 +494,7 @@
     {
       "name": "VXM Cinema AI",
       "version": "1.4",
-      "category": "Ứng dụng khác",
+      "category": "Phim truyện",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/vxm-cinema-ai.png",
       "file": "VXM.Cinema.AI.1.4.apk",
       "size": "603 KB",
@@ -504,7 +504,7 @@
     {
       "name": "VXM Karaoke",
       "version": "2.0.1",
-      "category": "Ứng dụng khác",
+      "category": "Giải trí",
       "icon": "",
       "file": "VXM.Karaoke.2.0.1.apk",
       "size": "6.32 MB",
