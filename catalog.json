@@ -425,7 +425,7 @@
       "name": "Tất cả APP",
       "version": "1.0",
       "category": "Tiện ích",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/ttc-app.png",
       "file": "T.t.c.APP.1.0.apk",
       "size": "517 KB",
       "sha256": "d31f5c17574e45e9c3c73fb90aae4823992d4b2e1a53819127d219a6ca4271cb",
