@@ -363,13 +363,13 @@
     },
     {
       "name": "Super OK",
-      "version": "4.7",
+      "version": "4.8",
       "category": "Giải trí",
       "icon": "https://raw.githubusercontent.com/thongdp00/HT-Store/main/icon/super-ok.png",
-      "file": "Super.OK.4.7.apk",
+      "file": "Super.OK.4.8.apk",
       "size": "59.9 MB",
-      "sha256": "831af4434759797adfcb24f4ea7eb4d81ae0a521114db2149a4a1e19b2356823",
-      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Super.OK.4.7.apk"
+      "sha256": "27e03a842f296ae47a9c22e01afd123b9c946001a4a7dfed53f165bac3af707e",
+      "url": "https://github.com/thongdp00/HT-Store/releases/download/apps/Super.OK.4.8.apk"
     },
     {
       "name": "TiviMate",
